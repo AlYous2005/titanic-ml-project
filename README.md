@@ -3,7 +3,7 @@
 An interactive web-based Machine Learning system built with **Streamlit** for the **Machine Learning (10672311)** course at An-Najah National University (Fall 2026).
 
 ## Live Demo
-- **Deployed App:** `<PUT_YOUR_STREAMLIT_LINK_HERE>`
+- **Deployed App:** `[https://titanic-ml-project-bna5swxbpxgc5hkynzrykb.streamlit.app]`
 
 ## Features
 - **Dataset Selection & EDA:** Use the built-in Titanic dataset (`data/titanic.csv`, 891 rows x 12 columns) or upload any custom CSV file. Inspect missing values, class balance, and visualizations.
